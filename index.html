@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chat & Status Rame-Rame</title>
+<link rel="stylesheet" href="style.css">
+<!-- Appwrite SDK -->
+<script src="https://cdn.jsdelivr.net/npm/appwrite@8.5.0/dist/appwrite.min.js"></script>
+</head>
+<body>
+
+<div id="loginScreen">
+  <input type="text" id="usernameInput" placeholder="Masukan nama panggilan" />
+  <button id="loginBtn">Masuk</button>
+</div>
+
+<div id="mainApp">
+  <div id="statusFeed">
+    <h3>Status Rame-Rame</h3>
+    <div id="statuses"></div>
+    <input type="text" id="statusInput" placeholder="Buat status/story" />
+    <button id="postStatusBtn">Post</button>
+  </div>
+
+  <div id="chatRoom">
+    <h3>Chat Room</h3>
+    <div id="chatMessages"></div>
+    <input type="text" id="chatInput" placeholder="Kirim pesan" />
+    <button id="sendChatBtn">Kirim</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
